@@ -117,6 +117,9 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Επεξεργασία Υπόβαθρο Εργασίας</value>
   </data>
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+    <value>Τα frameworks «καθαρού σκληρού υλικού» παρέχουν το σφυρί και τα καρφιά, ενώ το Aiursoft Template παρέχει ένα ολοκληρωμένο, έτοιμο για κατοίκηση σπίτι. Σεβόμαστε τα εξαιρετικά frameworks όπως το ASP.NET, το Spring Boot ή το Django, αλλά γνωρίζουμε ότι το {0}, δεν θα πρέπει να ξοδεύετε μια εβδομάδα γράφοντας συστήματα σύνδεσης, διαμορφώνοντας CI/CD ή αντιμετωπίζοντας OIDC.</value>
+  </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Φιλικό για αρχάριους</value>
   </data>
