@@ -117,6 +117,9 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>Arka Plan İşlem İşleme</value>
   </data>
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+    <value>Çıplak metal çerçeveler çekiç ve çivileri sağlar, ancak Aiursoft Template tamamlanmış, taşınmaya hazır bir ev sunar. ASP.NET, Spring Boot veya Django gibi harika çerçevelere saygı duyuyoruz, ancak {0} yılında bir haftayı giriş sistemleri yazmak, CI/CD yapılandırmak veya OIDC ile uğraşmak için harcamamanız gerektiğini biliyoruz.</value>
+  </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Kullanıcı Dostu</value>
   </data>

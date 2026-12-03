@@ -122,6 +122,9 @@ Sign in with the initial local account to explore user and role management, file
 * [DocsViewer](https://github.com/aiursoftweb/docsviewer)
 * [S360](https://github.com/aiursoftweb/s360)
 * [AlertCenter](https://github.com/aiursoftweb/alertcenter)
+* [DMS](https://github.com/aiursoftweb/dms)
+* [ESRP Sign](https://github.com/aiursoftweb/esrpsign)
+* [LicenseServer](https://github.com/aiursoftweb/licenseserver)
 * [ChessServer](https://github.com/aiursoftweb/chessserver)
 
 ### README structure

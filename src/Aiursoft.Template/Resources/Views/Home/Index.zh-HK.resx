@@ -117,6 +117,9 @@
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
   </data>
+  <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
+    <value>裸框架提供的是錘子和釘子，而 Aiursoft Template 交付的是一套裝修完成、即入即住的住宅。我們尊重 ASP.NET、Spring Boot 或 Django 等優秀框架，但我們知道，在 {0} 年，你不應該花上一週去撰寫登入系統、配置 CI/CD，或處理 OIDC。</value>
+  </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>新手友好</value>
   </data>
