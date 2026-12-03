@@ -9,10 +9,12 @@ public abstract class BrowserTestBase : TestBase
     private IPlaywright? _playwright;
     private IBrowser? _browser;
     private IBrowserContext? _context;
+    private BrowserDiagnostics? _diagnostics;
     private bool _tracing;
 
     public TestContext TestContext { get; set; } = null!;
     protected IPage Page { get; private set; } = null!;
+    protected IBrowserContext Context => _context!;
     protected override string[] ServerArguments => ["AppSettings:AuthProvider=Local"];
     protected virtual IBrowserType BrowserType(IPlaywright playwright) => playwright.Chromium;
     protected virtual BrowserTypeLaunchOptions LaunchOptions => new()
@@ -32,10 +34,16 @@ public abstract class BrowserTestBase : TestBase
         {
             BaseURL = Http.BaseAddress!.AbsoluteUri
         });
+        _diagnostics = new BrowserDiagnostics(_context, IsTestOrigin);
+        _diagnostics.Start();
         await _context.Tracing.StartAsync(new TracingStartOptions { Screenshots = true, Snapshots = true });
         _tracing = true;
         Page = await _context.NewPageAsync();
     }
+
+    protected override Task PrepareServerAsync(IHost server) => server.CopyAvatarFileAsync();
+
+    private bool IsTestOrigin(Uri target) => Http.BaseAddress != null && Http.BaseAddress.IsBaseOf(target);
 
     [TestCleanup]
     public override async Task CleanServer()
@@ -73,7 +81,9 @@ public abstract class BrowserTestBase : TestBase
 
     private async Task SaveDiagnosticsAsync(IBrowserContext context)
     {
-        if (TestContext.CurrentTestOutcome == UnitTestOutcome.Passed)
+        var passed = TestContext.CurrentTestOutcome == UnitTestOutcome.Passed;
+        var hasBrowserErrors = _diagnostics?.Report(message => TestContext.WriteLine(message)) ?? false;
+        if (passed && !hasBrowserErrors)
         {
             if (_tracing) await context.Tracing.StopAsync();
             return;
@@ -89,6 +99,10 @@ public abstract class BrowserTestBase : TestBase
         if (Page is { IsClosed: false })
         {
             await CaptureAsync("page.png", path => Page.ScreenshotAsync(new() { Path = path, Timeout = 5_000 }));
+        }
+        if (passed)
+        {
+            BrowserDiagnostics.AssertNoErrors(hasBrowserErrors);
         }
 
         async Task CaptureAsync(string name, Func<string, Task> capture)

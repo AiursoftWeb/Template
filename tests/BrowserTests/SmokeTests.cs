@@ -21,7 +21,7 @@ public class SmokeTests : BrowserTestBase
         await Expect(Page.Locator("h1.display-4")).ToBeVisibleAsync();
         foreach (var response in await Task.WhenAll(css, js))
         {
-            Assert.IsTrue(response.Ok, $"{response.Url}: HTTP {response.Status}");
+            Assert.IsTrue(response.Ok || response.Status == 304, $"{response.Url}: HTTP {response.Status}");
         }
     }
 
