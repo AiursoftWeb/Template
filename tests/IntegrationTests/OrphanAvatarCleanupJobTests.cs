@@ -27,7 +27,8 @@ public class OrphanAvatarCleanupJobTests : TestBase
 
     private async Task RunJob()
     {
-        var job = GetService<OrphanAvatarCleanupJob>();
+        using var scope = Server!.Services.CreateScope();
+        var job = scope.ServiceProvider.GetRequiredService<OrphanAvatarCleanupJob>();
         await job.ExecuteAsync();
     }
 
@@ -65,7 +66,8 @@ public class OrphanAvatarCleanupJobTests : TestBase
         var referencedPath = CreateAvatarFile(filename, isOld: true);
         try
         {
-            var userManager = GetService<UserManager<User>>();
+            using var scope = Server!.Services.CreateScope();
+            var userManager = scope.ServiceProvider.GetRequiredService<UserManager<User>>();
             var admin = await userManager.Users.FirstAsync();
             admin.AvatarRelativePath = $"avatar/{filename}";
             var updateResult = await userManager.UpdateAsync(admin);

@@ -320,6 +320,14 @@ The [application configuration](src/Aiursoft.Template/appsettings.json) document
 
 ## How to contribute
 
+### Browser tests
+
+Run the Playwright tests with `dotnet test tests/Aiursoft.Template.Tests.csproj --filter 'TestCategory=Browser'`. The default browser is installed Google Chrome. Set `TEMPLATE_TEST_BROWSER_EXECUTABLE` to use a specific compatible Chromium executable.
+
+The common browser fixture captures console warnings, console errors, unhandled JavaScript exceptions, HTTP errors and failed requests across all pages in each test context. Warnings are logged without failing the test; unexpected errors and critical same-origin request failures fail an otherwise passing test after trace and screenshot capture. An existing test failure remains the primary failure. These checks cover only the pages and actions exercised by the tests.
+
+Application-owned static resources are copied to the test output and the default avatar is initialized in the browser fixture. The application's existing frontend build supplies the npm assets. No production or shared CI configuration changes are required.
+
 There are many ways to contribute to the project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
 Even if you with push rights on the repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your workflow cruft out of sight.
