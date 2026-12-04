@@ -1,8 +1,42 @@
+using Aiursoft.DbTools;
+using Aiursoft.Template.Configuration;
+using Aiursoft.Template.Entities;
+using Microsoft.EntityFrameworkCore;
+
 namespace Aiursoft.Template.Tests.BrowserTests;
 
 [TestClass]
 public class BrowserDiagnosticsTests : BrowserTestBase
 {
+    [TestMethod]
+    public async Task BrowserHostsDoNotShareAvatarOrLogoSettings()
+    {
+        using var otherHost = await CreateHostAsync(ServerArguments, 0);
+        await otherHost.UpdateDbAsync<TemplateDbContext>();
+        await otherHost.SeedAsync();
+        const string missingFile = "missing-from-another-host.png";
+        using (var scope = otherHost.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var admin = await db.Users.SingleAsync(user => user.Email == "admin@default.com");
+            admin.AvatarRelativePath = missingFile;
+            var logo = await db.GlobalSettings.SingleOrDefaultAsync(setting => setting.Key == SettingsMap.ProjectLogo);
+            if (logo == null)
+                db.GlobalSettings.Add(new GlobalSetting { Key = SettingsMap.ProjectLogo, Value = missingFile });
+            else
+                logo.Value = missingFile;
+            await db.SaveChangesAsync();
+        }
+
+        using var ownScope = Server!.Services.CreateScope();
+        var ownDb = ownScope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+        Assert.AreEqual(User.DefaultAvatarPath,
+            (await ownDb.Users.SingleAsync(user => user.Email == "admin@default.com")).AvatarRelativePath);
+        Assert.IsFalse(await ownDb.GlobalSettings.AnyAsync(setting =>
+            setting.Key == SettingsMap.ProjectLogo && setting.Value == missingFile),
+            "Browser hosts must not inherit another host's file references.");
+    }
+
     [TestMethod]
     public async Task CapturesWarningsAndRejectsUnexpectedErrorsAcrossPages()
     {

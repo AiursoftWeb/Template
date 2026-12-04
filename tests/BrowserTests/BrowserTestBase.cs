@@ -1,5 +1,11 @@
+using Aiursoft.Template.InMemory;
 using Aiursoft.Template.Tests.IntegrationTests;
+using Aiursoft.WebTools.Abstractions.Models;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Infrastructure;
+using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Playwright;
+using static Aiursoft.WebTools.Extends;
 
 namespace Aiursoft.Template.Tests.BrowserTests;
 
@@ -39,6 +45,22 @@ public abstract class BrowserTestBase : TestBase
         await _context.Tracing.StartAsync(new TracingStartOptions { Screenshots = true, Snapshots = true });
         _tracing = true;
         Page = await _context.NewPageAsync();
+    }
+
+    protected override async Task<IHost> CreateHostAsync(string[] arguments, int port) =>
+        await AppAsync<BrowserStartup>(["--applicationName", typeof(Startup).Assembly.GetName().Name!, ..arguments], port: port);
+
+    private sealed class BrowserStartup : Startup, IWebStartup
+    {
+        void IWebStartup.ConfigureServices(IConfiguration configuration, IWebHostEnvironment environment, IServiceCollection services)
+        {
+            base.ConfigureServices(configuration, environment, services);
+            // 每个宿主独立命名，避免继承其他测试遗留的 Logo、头像等数据库引用。
+            var databaseName = $"browser-{Guid.NewGuid():N}";
+            services.RemoveAll<DbContextOptions<InMemoryContext>>();
+            services.RemoveAll<IDbContextOptionsConfiguration<InMemoryContext>>();
+            services.AddDbContext<InMemoryContext>(options => options.UseInMemoryDatabase(databaseName));
+        }
     }
 
     protected override Task PrepareServerAsync(IHost server) => server.CopyAvatarFileAsync();

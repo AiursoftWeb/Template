@@ -27,6 +27,9 @@ public abstract class TestBase
 
     protected virtual Task PrepareServerAsync(IHost server) => Task.CompletedTask;
 
+    protected virtual async Task<IHost> CreateHostAsync(string[] arguments, int port) =>
+        await AppAsync<Startup>(arguments, port: port);
+
     [TestInitialize]
     public virtual async Task CreateServer()
     {
@@ -35,7 +38,7 @@ public abstract class TestBase
         _storagePath = Directory.CreateTempSubdirectory("AiursoftTests-").FullName;
         try
         {
-            Server = await AppAsync<Startup>([..ServerArguments, $"Storage:Path={_storagePath}"], port: reservation.Port);
+            Server = await CreateHostAsync([..ServerArguments, $"Storage:Path={_storagePath}"], reservation.Port);
             reservation.ConfigureServer(Server);
             await PrepareServerAsync(Server);
             await Server.UpdateDbAsync<TemplateDbContext>();
