@@ -125,6 +125,7 @@ Sign in with the initial local account to explore user and role management, file
 * [DMS](https://github.com/aiursoftweb/dms)
 * [ESRP Sign](https://github.com/aiursoftweb/esrpsign)
 * [LicenseServer](https://github.com/aiursoftweb/licenseserver)
+* [LightHappier](https://github.com/aiursoftweb/lighthappier)
 * [ChessServer](https://github.com/aiursoftweb/chessserver)
 
 ### README structure
