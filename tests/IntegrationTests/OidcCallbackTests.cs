@@ -5,6 +5,7 @@ using Aiursoft.Template.Configuration;
 using Aiursoft.DbTools;
 using Aiursoft.Template.Entities;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authentication.OpenIdConnect;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Extensions.Options;
@@ -251,6 +252,40 @@ public class OidcCallbackTests
         Assert.AreEqual(expectedDisplayName, user.DisplayName);
         Assert.AreEqual("callback-user", user.UserName);
         Assert.AreEqual("callback-user@example.com", user.Email);
+    }
+
+    [TestMethod]
+    public void OidcOptionsDoNotPersistUpstreamTokensInExternalCookie()
+    {
+        Assert.IsFalse(_options.SaveTokens,
+            "OIDC must not persist unused upstream tokens into Identity.External cookies.");
+        Assert.AreEqual(IdentityConstants.ExternalScheme, _options.SignInScheme);
+
+        var externalCookieOptions = Server!.Services
+            .GetRequiredService<IOptionsMonitor<CookieAuthenticationOptions>>()
+            .Get(IdentityConstants.ExternalScheme);
+        var principal = new ClaimsPrincipal(new ClaimsIdentity(
+        [
+            new Claim("sub", "callback-subject"),
+            new Claim("preferred_username", "callback-user"),
+            new Claim("email", "callback-user@example.com")
+        ], OpenIdConnectDefaults.AuthenticationScheme));
+
+        var withoutTokens = externalCookieOptions.TicketDataFormat.Protect(
+            new AuthenticationTicket(principal, new AuthenticationProperties(), IdentityConstants.ExternalScheme));
+        var propsWithTokens = new AuthenticationProperties();
+        propsWithTokens.StoreTokens(
+        [
+            new AuthenticationToken { Name = "id_token", Value = new string('a', 3000) },
+            new AuthenticationToken { Name = "access_token", Value = new string('b', 3000) }
+        ]);
+        var withTokens = externalCookieOptions.TicketDataFormat.Protect(
+            new AuthenticationTicket(principal, propsWithTokens, IdentityConstants.ExternalScheme));
+
+        Assert.IsTrue(withoutTokens.Length < 2048,
+            $"Expected compact external cookie without upstream tokens, got {withoutTokens.Length} bytes.");
+        Assert.IsTrue(withTokens.Length > 4096,
+            $"Expected saved upstream tokens to exceed single-cookie chunk size, got {withTokens.Length} bytes.");
     }
 
     private async Task AssertFailure(Exception exception, bool recoverable)
