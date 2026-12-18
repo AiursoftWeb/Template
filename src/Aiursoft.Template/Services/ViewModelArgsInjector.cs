@@ -87,7 +87,10 @@ public class ViewModelArgsInjector(
         HttpContext context,
         UiStackLayoutViewModel toInject)
     {
+        // Keys for PageTitle are registered centrally in the constructor above.
+#pragma warning disable DL0001
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
+#pragma warning restore DL0001
         toInject.AppName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
         toInject.Theme = UiTheme.Light;
         toInject.SidebarTheme = UiSidebarTheme.Default;
@@ -103,7 +106,10 @@ public class ViewModelArgsInjector(
         var projectName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
         var brandName = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandName).GetAwaiter().GetResult();
         var brandHomeUrl = globalSettingsService.GetSettingValueAsync(SettingsMap.BrandHomeUrl).GetAwaiter().GetResult();
+        // Keys for PageTitle are registered centrally in the constructor above.
+#pragma warning disable DL0001
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
+#pragma warning restore DL0001
         toInject.AppName = projectName;
         toInject.Theme = preferDarkTheme ? UiTheme.Dark : UiTheme.Light;
         toInject.SidebarTheme = preferDarkTheme ? UiSidebarTheme.Dark : UiSidebarTheme.Default;
@@ -149,7 +155,10 @@ public class ViewModelArgsInjector(
                         linksForView.Add(new CascadedLink
                         {
                             Href = linkDef.Href,
+                            // Navigation labels are registered centrally in the constructor above.
+#pragma warning disable DL0001
                             Text = localizer[linkDef.Text]
+#pragma warning restore DL0001
                         });
                     }
                 }
@@ -159,7 +168,9 @@ public class ViewModelArgsInjector(
                     itemsForView.Add(new CascadedSideBarItem
                     {
                         UniqueId = itemDef.UniqueId,
+#pragma warning disable DL0001
                         Text = localizer[itemDef.Text],
+#pragma warning restore DL0001
                         LucideIcon = itemDef.Icon,
                         IsActive = linksForView.Any(l =>
                         {
@@ -177,7 +188,9 @@ public class ViewModelArgsInjector(
             {
                 navGroupsForView.Add(new NavGroup
                 {
+#pragma warning disable DL0001
                     Name = localizer[groupDef.Name],
+#pragma warning restore DL0001
                     Items = itemsForView.Select(t => (SideBarItem)t).ToList()
                 });
             }
