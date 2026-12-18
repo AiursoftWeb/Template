@@ -23,7 +23,8 @@ public class LintScriptTests
 
     private static async Task<(int ExitCode, string StdOut, string StdErr)> RunLintInSandboxAsync(
         string jbScriptBody,
-        string? preExistingReport = null)
+        string? preExistingReport = null,
+        Dictionary<string, string>? extraFiles = null)
     {
         var repoRoot = FindRepoRoot();
         var tempRoot = Path.Combine(Path.GetTempPath(), $"template-lint-test-{Guid.NewGuid():N}");
@@ -38,6 +39,16 @@ public class LintScriptTests
             await File.WriteAllTextAsync(Path.Combine(tempRoot, "Sample.sln"), string.Empty);
             await File.WriteAllTextAsync(Path.Combine(tempRoot, "nuget.config"), "<configuration />");
             await File.WriteAllTextAsync(Path.Combine(srcDir, "Safe.cs"), "public class Safe { }");
+
+            if (extraFiles is not null)
+            {
+                foreach (var (relativePath, content) in extraFiles)
+                {
+                    var fullPath = Path.Combine(tempRoot, relativePath);
+                    Directory.CreateDirectory(Path.GetDirectoryName(fullPath)!);
+                    await File.WriteAllTextAsync(fullPath, content);
+                }
+            }
 
             if (preExistingReport is not null)
             {
@@ -209,5 +220,62 @@ public class LintScriptTests
         StringAssert.Contains(result.StdOut, "Linting FAILED!");
         StringAssert.Contains(result.StdOut, "src/Safe.cs");
         StringAssert.Contains(result.StdOut, "Local variable is unused");
+    }
+
+    [TestMethod]
+    public async Task LintFailsWhenOidcSaveTokensIsEnabled()
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            Assert.Inconclusive("Shell script test runs on Unix environments.");
+        }
+
+        var result = await RunLintInSandboxAsync(
+            "exit 0",
+            extraFiles: new Dictionary<string, string>
+            {
+                ["src/Auth.cs"] = "options.SaveTokens = true;"
+            });
+
+        Assert.AreEqual(1, result.ExitCode);
+        StringAssert.Contains(result.StdOut, "OIDC SaveTokens must remain disabled");
+    }
+
+    [TestMethod]
+    public async Task LintFailsWhenSqliteSharedCacheIsConfigured()
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            Assert.Inconclusive("Shell script test runs on Unix environments.");
+        }
+
+        var result = await RunLintInSandboxAsync(
+            "exit 0",
+            extraFiles: new Dictionary<string, string>
+            {
+                ["src/appsettings.json"] = """{ "ConnectionStrings": { "Default": "DataSource=app.db;Cache=Shared" } }"""
+            });
+
+        Assert.AreEqual(1, result.ExitCode);
+        StringAssert.Contains(result.StdOut, "SQLite Cache=Shared is forbidden");
+    }
+
+    [TestMethod]
+    public async Task LintFailsWhenMoqDependencyIsReferenced()
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            Assert.Inconclusive("Shell script test runs on Unix environments.");
+        }
+
+        var result = await RunLintInSandboxAsync(
+            "exit 0",
+            extraFiles: new Dictionary<string, string>
+            {
+                ["tests/Sample.Tests.csproj"] = """<Project><ItemGroup><PackageReference Include="Moq" Version="4.20.0" /></ItemGroup></Project>"""
+            });
+
+        Assert.AreEqual(1, result.ExitCode);
+        StringAssert.Contains(result.StdOut, "Moq is forbidden");
     }
 }
