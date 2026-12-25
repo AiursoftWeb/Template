@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌首頁的連結</value>
+    <value>品牌首頁的連結。</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>測試用的虛擬選項</value>
+    <value>測試用的虛擬選項。</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>測試用的虛擬數字。</value>
@@ -58,7 +58,7 @@
     <value>適用於中國大陸使用者的 ICP 備案號碼。留空則隱藏。</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>頁尾顯示的品牌名稱</value>
+    <value>頁尾顯示的品牌名稱。</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>專案的標誌顯示於導覽列與頁尾。支援 jpg、png、svg 格式。</value>

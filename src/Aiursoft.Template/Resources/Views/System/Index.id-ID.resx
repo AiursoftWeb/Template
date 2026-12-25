@@ -163,7 +163,7 @@
     <value>Ini akan mematikan aplikasi dengan lancar. Manajer proses diharapkan akan memulihkannya.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Jumlah Benang</value>
+    <value>Jumlah Thread</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Waktu Aktif</value>

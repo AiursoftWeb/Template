@@ -37,7 +37,7 @@
     <value>Uredi ovog korisnika</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Učinkovite dopuštenja</value>
+    <value>Važeća dopuštenja</value>
   </data>
   <data name="Profile Details" xml:space="preserve">
     <value>Detalji profila</value>
@@ -46,7 +46,7 @@
     <value>Ovaj korisnik nema nijednu aktivnu dozvolu.</value>
   </data>
   <data name="This user has not been assigned any roles." xml:space="preserve">
-    <value>Ovaj korisniku nisu dodijeljene nikakve uloge.</value>
+    <value>Ovom korisniku nisu dodijeljene nikakve uloge.</value>
   </data>
   <data name="User Details:" xml:space="preserve">
     <value>Podaci o korisniku:</value>

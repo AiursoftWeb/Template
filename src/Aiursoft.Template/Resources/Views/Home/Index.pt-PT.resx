@@ -118,19 +118,19 @@
     <value>Processamento de Tarefas em Segundo Plano</value>
   </data>
   <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
-    <value>Os frameworks em metal nu fornecem o martelo e os pregos, enquanto o Aiursoft Template entrega uma casa terminada, pronta para habitar. Respeitamos grandes frameworks como ASP.NET, Spring Boot ou Django, mas sabemos que em {0}, não deve perder uma semana a escrever sistemas de login, a configurar CI/CD ou a lidar com OIDC.</value>
+    <value>Os frameworks básicos fornecem o martelo e os pregos, enquanto o Aiursoft Template entrega uma casa terminada, pronta a habitar. Respeitamos grandes frameworks como ASP.NET, Spring Boot ou Django, mas sabemos que em {0}, não deve perder uma semana a escrever sistemas de início de sessão, a configurar CI/CD ou a lidar com OIDC.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Amigável para Iniciantes</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Tutoriais Bilingues</value>
+    <value>Tutoriais Bilíngues</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>Construa uma vez, execute em qualquer lugar. Arquitetura totalmente contêinerizada.</value>
+    <value>Construa uma vez, execute em qualquer lugar. Arquitetura totalmente contentorizada.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>Constrói o teu próximo grande projeto,</value>
+    <value>Construa o seu próximo grande projeto,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Desenvolvido para engenheiros que se importam com a qualidade.</value>
@@ -265,7 +265,7 @@
     <value>Página de Discussões</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native Docker</value>
+    <value>Nativo de Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para Implementação</value>
@@ -289,10 +289,10 @@
     <value>Escreva testes de integração de forma eficaz utilizando bases de dados em memória, sistemas de ficheiros temporários, mocking integrado e simulação de pedidos HTTP do mundo real.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
-    <value>Enforcado</value>
+    <value>Obrigatório</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>Porta de qualidade obrigatória</value>
+    <value>Controlo de qualidade obrigatório</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>C# Empresarial</value>
@@ -394,7 +394,7 @@
     <value>Gerir tarefas recorrentes como limpeza e sincronização com uma interface gráfica abrangente para monitorizar o histórico de execução e os registos.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>Tutoriais práticos adequados para estágiarios em ciência da computação.</value>
+    <value>Tutoriais práticos adequados para estagiários em ciência da computação.</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Escrito manualmente com base em Políticas</value>
@@ -454,7 +454,7 @@
     <value>Gestão Integrada de Ficheiros</value>
   </data>
   <data name="Integration Testing Harness" xml:space="preserve">
-    <value>Harness de Testes de Integração</value>
+    <value>Estrutura de Testes de Integração</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
     <value>Adequado para Estagiários</value>
@@ -487,7 +487,7 @@
     <value>Licença MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>Licença MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Manter Alta Qualidade de Código</value>
@@ -595,7 +595,7 @@
     <value>É necessário o Pint ou similar</value>
   </data>
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
-    <value>Sondas de saúde e prontidão pré-configuradas</value>
+    <value>Sondas /healthz e de prontidão pré-configuradas</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
     <value>Pipelines CI/CD pré-configuradas especificamente para o GitLab.</value>
@@ -607,7 +607,7 @@
     <value>Pipelines pré-configuradas para dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Gate de Qualidade</value>
+    <value>Controlo de Qualidade</value>
   </data>
   <data name="Quick setup with H2 database" xml:space="preserve">
     <value>Configuração rápida com base de dados H2</value>
@@ -649,10 +649,10 @@
     <value>Mude com confiança</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
-    <value>Simples &amp; Fáceis</value>
+    <value>Simples e Fácil</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Container Único</value>
+    <value>Contentor Único</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Substituições de Configuração Inteligente</value>
@@ -700,13 +700,13 @@
     <value>Linting Fortemente Consistente</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
-    <value>Suporta o JetBrains Rider para correcções fáceis do estilo de código.</value>
+    <value>Suporta o JetBrains Rider para correções fáceis do estilo de código.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
     <value>Suporta tanto variáveis de ambiente como definições baseadas em base de dados, com prioridade automática atribuída às variáveis de ambiente para sobreposições sem problemas.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
-    <value>Executador de Tarefas</value>
+    <value>Executor de Tarefas</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Líder Técnico</value>
@@ -715,7 +715,7 @@
     <value>Integração com o Terminus disponível</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
-    <value>Testar fatias com o MockMvc</value>
+    <value>Testes por camadas (test slices) com o MockMvc</value>
   </data>
   <data name="TestCase with test client" xml:space="preserve">
     <value>TestCase com cliente de teste</value>
@@ -727,7 +727,7 @@
     <value>A Filosofia</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>A fundação empresarial .NET definitiva e comprovada em combate. Desde Auth até AI, resolvemos as partes difíceis para que você não precise.</value>
+    <value>A base empresarial .NET definitiva e testada em produção. Da autenticação à IA, resolvemos as partes difíceis para que não tenha de o fazer.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>A barra de navegação ajusta-se automaticamente com base nas funções e permissões do utilizador.</value>
@@ -748,7 +748,7 @@
     <value>Campos com suporte a fuso horário</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Confiança de aplicações de produção, incluindo AnduinOS, StatHub e Warp. Não partilhamos apenas este código; corremos toda a nossa empresa com ele.</value>
+    <value>Utilizado com confiança por aplicações em produção, incluindo AnduinOS, StatHub e Warp. Não partilhamos apenas este código; gerimos toda a nossa empresa com ele.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Ambiente Unificado</value>

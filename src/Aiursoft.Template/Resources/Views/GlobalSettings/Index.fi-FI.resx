@@ -46,7 +46,7 @@
     <value>Yleiset asetukset</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Hallitse sovelluksen yleisiä asetuksia. Konfiguraatiomuutokset ovat vain lukuun.</value>
+    <value>Hallitse sovelluksen yleisiä asetuksia. Konfiguraatio-ohitukset ovat vain luku -tilassa.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Ei määritetty</value>

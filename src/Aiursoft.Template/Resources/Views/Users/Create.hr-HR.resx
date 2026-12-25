@@ -46,7 +46,7 @@
     <value>Unesite korisničko ime</value>
   </data>
   <data name="OpenID Connect (OIDC) is enabled. User accounts are synchronized from an external identity provider. We strongly recommend creating new users on your OIDC provider to ensure they are managed centrally. This form will create a local-only account that exists solely within this application." xml:space="preserve">
-    <value>OpenID Connect (OIDC) je omogućen. Korisnički računi se sinkroniziraju s vanjskim pružateljem identiteta. Usmjereno preporučujemo stvaranje novih korisnika na vašem OIDC pružatelju kako bi se osiguralo da se upravlja centralno. Ovaj obrazac će stvoriti lokalni račun koji postoji isključivo unutar ove aplikacije.</value>
+    <value>OpenID Connect (OIDC) je omogućen. Korisnički računi se sinkroniziraju s vanjskog pružatelja identiteta. Toplo preporučujemo stvaranje novih korisnika na vašem OIDC pružatelju kako bi se osiguralo da se njima upravlja centralno. Ovaj obrazac će stvoriti lokalni račun koji postoji isključivo unutar ove aplikacije.</value>
   </data>
   <data name="Password" xml:space="preserve">
     <value>Lozinka</value>

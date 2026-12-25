@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌主页链接</value>
+    <value>品牌主页链接。</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>用于测试的占位选项</value>
+    <value>用于测试的占位选项。</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>用于测试的占位数字。</value>

@@ -22,10 +22,10 @@
     <value>Podrška tipa &quot;pošalji i zaboravi&quot; za dugotrajne zadatke (poput e-pošte ili AI), s grafičkim sučeljem za upravljanje redom, paralelnu obradu i otkazivanje.</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Ugrađeni sustav za upravljanje pristupom na temelju uloga (RBAC) za fino grančano upravljanje dopuštenjima.</value>
+    <value>Ugrađeni sustav za upravljanje pristupom na temelju uloga (RBAC) za precizno upravljanje dopuštenjima.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Potpuno rješenje za autenticaciju korisnika i upravljanje profilima.</value>
+    <value>Potpuno rješenje za autentifikaciju korisnika i upravljanje profilima.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Potpuno responzivni raspored koji lijepo izgleda na desktop i mobilnim uređajima.</value>
@@ -49,7 +49,7 @@
     <value>Automatsko upravljanje vremenskim zonama</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatska, AI-pogonjena prijevoda na 28 jezika.</value>
+    <value>Automatski prijevodi pokretani umjetnom inteligencijom na 28 jezika.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Obrada pozadinskih zadataka</value>
@@ -70,7 +70,7 @@
     <value>Razvijte isključivo u UTC formatu, dok sustav automatski pretvara i prikazuje datume u lokalnom vremenskom pojasu korisnika.</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerizirano za jednostavno razvrstavanje</value>
+    <value>Dockerizirano za jednostavnu implementaciju</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dinamička navigacijska traka</value>
@@ -85,10 +85,10 @@
     <value>Uključuje ugrađeni sustav za upravljanje datotekama s automatskom kompresijom avatarâ i zaštitom privatnosti.</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Obradujte redovite zadatke poput čišćenja i sinkronizacije pomoću sveobuhvatnog grafičkog sučelja za praćenje povijesti izvršavanja i zapisa.</value>
+    <value>Upravljajte ponavljajućim zadacima poput čišćenja i sinkronizacije pomoću sveobuhvatnog grafičkog sučelja za praćenje povijesti izvršavanja i zapisa.</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
-    <value>Hello World!</value>
+    <value>Pozdrav svijete!</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
     <value>Uključuje opsežnu dokumentaciju i praktične primjere kako biste brzo započeli.</value>
@@ -112,7 +112,7 @@
     <value>Pročitaj dokumentaciju</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Odgovorni dizajn</value>
+    <value>Responzivni dizajn</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
     <value>Robusno integracijsko testiranje</value>

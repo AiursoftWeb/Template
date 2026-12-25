@@ -79,7 +79,7 @@
     <value>Odobrava dopuštenje za stvaranje novih korisničkih računa.</value>
   </data>
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
-    <value>Dodjeljuje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se svi postavke i predmemori ponovno učitati.</value>
+    <value>Dodjeljuje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se sve postavke i predmemorija ponovno učitati.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Upravljanje globalnim postavkama</value>

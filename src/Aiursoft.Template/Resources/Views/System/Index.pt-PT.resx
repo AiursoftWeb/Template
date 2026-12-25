@@ -31,7 +31,7 @@
     <value>Tem a certeza de que pretende reiniciar a aplicação? Esta ação é irreversível e terminará todas as ligações ativas.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>Arquitectura da CPU</value>
+    <value>Arquitetura da CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
     <value>Núcleos da CPU</value>
@@ -82,7 +82,7 @@
     <value>É HTTPS</value>
   </data>
   <data name="Local Port" xml:space="preserve">
-    <value>Porto Local</value>
+    <value>Porta Local</value>
   </data>
   <data name="Machine Name" xml:space="preserve">
     <value>Nome da Máquina</value>

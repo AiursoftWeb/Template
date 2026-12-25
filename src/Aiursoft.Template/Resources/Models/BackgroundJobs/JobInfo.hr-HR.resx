@@ -31,10 +31,10 @@
     <value>Naziv posla</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Naziv redoslijeda</value>
+    <value>Naziv reda čekanja</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Redovano u</value>
+    <value>Stavljeno u red u</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Vrsta usluge</value>

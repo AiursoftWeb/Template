@@ -64,7 +64,7 @@
     <value>Logotip projekta prikazan u navigacijskoj traci i podnožju. Podržava jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Naziv projekta prikazan u prednjoj postaji.</value>
+    <value>Naziv projekta prikazan u korisničkom sučelju.</value>
   </data>
 
 </root>

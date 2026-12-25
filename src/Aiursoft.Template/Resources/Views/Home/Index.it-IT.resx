@@ -49,7 +49,7 @@
     <value>Ottieni di più con Aiursoft Template</value>
   </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
-    <value>Endpoint di salute di Actuator integrati</value>
+    <value>Endpoint di integrità di Actuator integrati</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>Sito di amministrazione incluso</value>
@@ -241,7 +241,7 @@
     <value>Integrazione profonda con DotLang AI</value>
   </data>
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
-    <value>Database SQLite predefinita, nessuna configurazione necessaria.</value>
+    <value>Database SQLite predefinito, nessuna configurazione necessaria.</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Progettato per tutti, dai principianti agli esperti.</value>
@@ -286,7 +286,7 @@
     <value>Passa facilmente tra provider come SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Scritta facilmente test di integrazione utilizzando database in memoria, sistemi di file temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
+    <value>Scrivi facilmente test di integrazione utilizzando database in memoria, file system temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
     <value>Obbligatorio</value>
@@ -385,7 +385,7 @@
     <value>Scala Globale</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Vai globali senza sforzo aggiuntivo.</value>
+    <value>Espanditi a livello globale senza sforzo aggiuntivo.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Vai alla dashboard</value>
@@ -400,7 +400,7 @@
     <value>Scritto a mano basato su Policies</value>
   </data>
   <data name="Health Checks &amp; Probes" xml:space="preserve">
-    <value>Verifiche di integrità e sonda</value>
+    <value>Verifiche di integrità e sonde</value>
   </data>
   <data name="Health Checks middleware available" xml:space="preserve">
     <value>Middleware Health Checks disponibile</value>
@@ -433,7 +433,7 @@
     <value>Come posso distribuire la mia applicazione?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Ho creato Aiursoft Template perché ero stanco di configurare gli stessi pipeline di Auth, Log e CI/CD per ogni nuovo progetto aziendale. Questo non è solo un modello; è l&apos;essenza delle migliori pratiche maturate negli anni in ambienti di produzione ad alta concorrenza. Permette al mio team di saltare la noiosa configurazione e passare direttamente alla logica aziendale.</value>
+    <value>Ho creato Aiursoft Template perché ero stanco di configurare le stesse pipeline di Auth, Log e CI/CD per ogni nuovo progetto aziendale. Questo non è solo un modello; è l'essenza delle migliori pratiche maturate negli anni in ambienti di produzione ad alta concorrenza. Permette al mio team di saltare la noiosa configurazione e passare direttamente alla logica di business.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Supporto IDE</value>
@@ -505,7 +505,7 @@
     <value>Gestione multi-fuso orario</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Support per più provider di database</value>
+    <value>Supporto per più provider di database</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Supporto per Database Multipli</value>
@@ -598,7 +598,7 @@
     <value>Sonde di stato preconfigurate /healthz e di prontezza</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Pipeline CI/CD preconfigurati specificamente per GitLab.</value>
+    <value>Pipeline CI/CD preconfigurate specificamente per GitLab.</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>Preconfigurato e testato</value>
@@ -703,7 +703,7 @@
     <value>Supporta JetBrains Rider per correggere facilmente lo stile del codice.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Supporta sia le variabili di ambiente che le impostazioni basate sul database, con priorità automatica alle variabili di ambiente per sovrascritture seamless.</value>
+    <value>Supporta sia le variabili d'ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d'ambiente per sovrascritture trasparenti.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Runner di attività</value>

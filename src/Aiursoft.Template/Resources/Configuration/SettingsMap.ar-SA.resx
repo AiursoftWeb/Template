@@ -58,13 +58,13 @@
     <value>رقم ترخيص ICP للمستخدمين في الصين القارية. اتركه فارغًا لإخفائه.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>اسم العلامة التجارية المُعرض في التذييل.</value>
+    <value>اسم العلامة التجارية المعروض في التذييل.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>الشعار الخاص بالمشروع يتم عرضه في شريط التنقل والقدم. يدعم jpg، png، svg.</value>
+    <value>شعار المشروع المعروض في شريط التنقل والتذييل. يدعم jpg وpng وsvg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>اسم المشروع المُعرض في الواجهة الأمامية.</value>
+    <value>اسم المشروع المعروض في الواجهة الأمامية.</value>
   </data>
 
 </root>

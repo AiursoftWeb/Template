@@ -46,7 +46,7 @@
     <value>Глобальні налаштування</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>Керування глобальними параметрами додатку. Оновлення конфігурації доступні лише для перегляду.</value>
+    <value>Керування глобальними параметрами застосунку. Перевизначення конфігурації доступні лише для читання.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>Не налаштовано</value>

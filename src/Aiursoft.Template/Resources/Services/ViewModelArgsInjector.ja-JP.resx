@@ -40,7 +40,7 @@
     <value>バックグラウンドジョブ</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Bad Request</value>
+    <value>不正なリクエスト</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>アバターを変更</value>
@@ -115,7 +115,7 @@
     <value>管理</value>
   </data>
   <data name="Not Found" xml:space="preserve">
-    <value>Not Found</value>
+    <value>見つかりません</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>権限の詳細</value>
