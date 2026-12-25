@@ -28,7 +28,7 @@
     <value>Test amaçlı bir sahte sayı.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Kullanıcı Adını Ayarlamaya İzin Ver</value>
+    <value>Kullanıcının Takma Adını Değiştirmesine İzin Ver</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Kullanıcıların profil yönetimi sayfasında takma isimlerini ayarlamasına izin ver.</value>
@@ -40,10 +40,10 @@
     <value>Marka Adı</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Yanlış Seçim</value>
+    <value>Test Seçeneği</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Yanlış Numara</value>
+    <value>Test Sayısı</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>ICP Numarası</value>
@@ -55,7 +55,7 @@
     <value>Proje Adı</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Çin ana karasında kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
+    <value>Çin ana karasındaki kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>Footer&apos;da gösterilen marka adı.</value>
@@ -64,7 +64,7 @@
     <value>Projenin logosu navbar ve footer&apos;da gösterilir. jpg, png, svg desteklenir.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontende görüntülenen proje adı.</value>
+    <value>Frontend'de görüntülenen proje adı.</value>
   </data>
 
 </root>

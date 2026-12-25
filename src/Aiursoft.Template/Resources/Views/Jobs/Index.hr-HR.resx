@@ -22,7 +22,7 @@
     <value>Radnje</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Pozadinske poslove</value>
+    <value>Pozadinski poslovi</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Odustani</value>
@@ -43,7 +43,7 @@
     <value>Zadnje izvršavanje</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Pritisnite i upravljajte redovima pozadinskih poslova. Pokrenite bilo koji registrirani posao ručno ili dopustite planera da ga pokrene automatski.</value>
+    <value>Pratite i upravljajte redovima pozadinskih poslova. Pokrenite bilo koji registrirani posao ručno ili dopustite planeru da ga pokrene automatski.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Nikada izvršeno</value>
@@ -61,10 +61,10 @@
     <value>Obrada</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>Reda</value>
+    <value>Red čekanja</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>Redovano u</value>
+    <value>Stavljeno u red u</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
     <value>Nedavna povijest izvršenja</value>

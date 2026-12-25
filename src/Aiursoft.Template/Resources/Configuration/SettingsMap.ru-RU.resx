@@ -22,16 +22,16 @@
     <value>Ссылка на домашнюю страницу бренда.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Временный выбор для тестирования.</value>
+    <value>Фиктивный вариант выбора для тестирования.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Заглушка для тестирования.</value>
+    <value>Фиктивное число для тестирования.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>Разрешить пользователю изменять никнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Позволить пользователям изменять свой ник в странице управления профилем.</value>
+    <value>Позволить пользователям изменять свой никнейм на странице управления профилем.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL домашней страницы бренда</value>
@@ -40,10 +40,10 @@
     <value>Название бренда</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Временный выбор</value>
+    <value>Фиктивный выбор</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Временное число</value>
+    <value>Фиктивное число</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Номер ICP</value>

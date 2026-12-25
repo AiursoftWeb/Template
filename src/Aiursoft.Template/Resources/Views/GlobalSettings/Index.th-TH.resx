@@ -46,7 +46,7 @@
     <value>การตั้งค่าทั่วไป</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>จัดการการตั้งค่าแอปพลิเคชันระดับโลก การเปลี่ยนแปลงการตั้งค่าที่มีการกำหนดค่าไว้แล้วเป็นแบบอ่านอย่างเดียว</value>
+    <value>จัดการการตั้งค่าส่วนกลางของแอปพลิเคชัน การตั้งค่าที่ถูกแทนที่โดยไฟล์กำหนดค่าจะเป็นแบบอ่านอย่างเดียว</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>ไม่ได้กำหนดค่า</value>
@@ -67,7 +67,7 @@
     <value>การตั้งค่าระบบ</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>การตั้งค่านี้ถูกแทนที่โดยการตั้งค่าตามการกำหนดค่า</value>
+    <value>การตั้งค่านี้ถูกแทนที่โดยไฟล์กำหนดค่า</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>ค่า</value>

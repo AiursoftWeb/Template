@@ -166,7 +166,7 @@
     <value>Aantal threads</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>Bereikbare tijd</value>
+    <value>Bedrijfstijd</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Gebruikersnaam</value>

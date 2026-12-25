@@ -43,10 +43,10 @@
     <value>أدخل السر</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>الإعدادات العالمية</value>
+    <value>الإعدادات العامة</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
-    <value>إدارة إعدادات التطبيق العالمية. الإعدادات المُعدَّلة حسب التهيئة تكون فقط للقراءة.</value>
+    <value>إدارة إعدادات التطبيق العامة. التجاوزات المُعرّفة في التهيئة تكون للقراءة فقط.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
     <value>غير مُهيأ</value>
@@ -67,7 +67,7 @@
     <value>تكوين النظام</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>تم تجاوز إعداد هذا الإعداد من خلال التهيئة.</value>
+    <value>تم تجاوز هذا الإعداد من خلال التهيئة.</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>القيمة</value>

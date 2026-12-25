@@ -94,7 +94,7 @@
     <value>วิธีการ</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>การย้ายถิ่นฐาน</value>
+    <value>การย้ายฐานข้อมูล</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>เส้นทาง</value>

@@ -97,7 +97,7 @@
     <value>Scrieți ușor teste de integrare folosind baze de date în memorie, sisteme de fișiere temporare, mocking integrat și simulare a cererilor HTTP din lumea reală.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Oferește un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarelor și protecție a confidențialității.</value>
+    <value>Oferă un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Dispune de un sistem integrat de gestionare a fișierelor cu compresie automată a avatarurilor.</value>
@@ -118,7 +118,7 @@
     <value>Modelele sunt validate pe ambele părți, client și server, pe baza anotărilor de date.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Suport pentru mai multe furnizori de baze de date</value>
+    <value>Suport pentru mai mulți furnizori de baze de date</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Suport pentru Multiple Baze de Date</value>
@@ -145,7 +145,7 @@
     <value>Integrați-vă fără probleme cu orice furnizor OpenID Connect, cu sincronizare automată a rolurilor.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Supravățuiri inteligente de configurare</value>
+    <value>Suprascrieri inteligente de configurare</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează la setările sistemului utilizatorului.</value>

@@ -118,7 +118,7 @@
     <value>Procesamiento de trabajos en segundo plano</value>
   </data>
   <data name="Bare-metal frameworks provide the hammer and nails, while Aiursoft Template delivers a finished, ready-to-move-in home. We respect great frameworks like ASP.NET, Spring Boot or Django, but we know that in {0}, you shouldn&apos;t spend a week writing login systems, configuring CI/CD, or dealing with OIDC." xml:space="preserve">
-    <value>Los frameworks a nivel de hardware proporcionan el martillo y los clavos, mientras que Aiursoft Template entrega una casa terminada, lista para mudarse. Respetamos grandes frameworks como ASP.NET, Spring Boot o Django, pero sabemos que en {0}, no deberías pasar una semana escribiendo sistemas de inicio de sesión, configurando CI/CD o lidiando con OIDC.</value>
+    <value>Los frameworks básicos proporcionan el martillo y los clavos, mientras que Aiursoft Template ofrece una casa terminada, lista para entrar a vivir. Respetamos grandes frameworks como ASP.NET, Spring Boot o Django, pero sabemos que en {0}, no deberías pasar una semana escribiendo sistemas de inicio de sesión, configurando CI/CD o lidiando con OIDC.</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Amigable para principiantes</value>
@@ -265,7 +265,7 @@
     <value>Página de Discusiones</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native de Docker</value>
+    <value>Nativo de Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Dockerizado para despliegue</value>
@@ -340,7 +340,7 @@
     <value>Fundador y Arquitecto de Aiursoft</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
-    <value>Marco vs. Solución</value>
+    <value>Framework vs. Solución</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
@@ -595,7 +595,7 @@
     <value>Se necesita Pint o similar</value>
   </data>
   <data name="Pre-configured /healthz and readiness probes" xml:space="preserve">
-    <value>Sondas de /healthz y estado listas preconfiguradas</value>
+    <value>Sondas /healthz y de disponibilidad preconfiguradas</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
     <value>Pipelines de CI/CD preconfigurados específicamente para GitLab.</value>
@@ -607,7 +607,7 @@
     <value>Pipelines preconfigurados para dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Puerta de calidad</value>
+    <value>Control de calidad</value>
   </data>
   <data name="Quick setup with H2 database" xml:space="preserve">
     <value>Configuración rápida con base de datos H2</value>
@@ -715,7 +715,7 @@
     <value>Integración con Terminus disponible</value>
   </data>
   <data name="Test slices with MockMvc" xml:space="preserve">
-    <value>Probar segmentos con MockMvc</value>
+    <value>Pruebas por capas (test slices) con MockMvc</value>
   </data>
   <data name="TestCase with test client" xml:space="preserve">
     <value>TestCase con cliente de prueba</value>
@@ -727,7 +727,7 @@
     <value>La Filosofía</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>La fundación empresarial .NET definitiva y comprobada en combate. Desde la autenticación hasta la inteligencia artificial, hemos resuelto las partes difíciles para que tú no tengas que hacerlo.</value>
+    <value>La base empresarial .NET definitiva y probada en producción. Desde la autenticación hasta la inteligencia artificial, hemos resuelto las partes difíciles para que tú no tengas que hacerlo.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>La barra de navegación se ajusta automáticamente en función de los roles y permisos del usuario.</value>
@@ -748,7 +748,7 @@
     <value>Campos sensibles a la zona horaria</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Confiable para aplicaciones de producción, incluyendo AnduinOS, StatHub y Warp. No solo compartimos este código; operamos toda nuestra empresa con él.</value>
+    <value>Respaldado por aplicaciones en producción, incluyendo AnduinOS, StatHub y Warp. No solo compartimos este código; operamos toda nuestra empresa con él.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Entorno unificado</value>

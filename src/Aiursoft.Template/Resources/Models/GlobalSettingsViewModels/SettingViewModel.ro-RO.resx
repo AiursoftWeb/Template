@@ -34,7 +34,7 @@
     <value>Este configurat</value>
   </data>
   <data name="Is overridden by config" xml:space="preserve">
-    <value>Este anulat de configurare</value>
+    <value>Este suprascris de configurare</value>
   </data>
   <data name="Key" xml:space="preserve">
     <value>Cheie</value>

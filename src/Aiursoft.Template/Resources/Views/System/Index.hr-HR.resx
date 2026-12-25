@@ -61,7 +61,7 @@
     <value>Docker spremnik</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>Environment</value>
+    <value>Okruženje</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>GC memorija</value>
@@ -70,7 +70,7 @@
     <value>Način GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Broj ručki</value>
+    <value>Broj handleova</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Zaglavlje</value>
@@ -100,7 +100,7 @@
     <value>Putanja</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Zadržano: {0}</value>
+    <value>Na čekanju: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arhitektura procesa</value>

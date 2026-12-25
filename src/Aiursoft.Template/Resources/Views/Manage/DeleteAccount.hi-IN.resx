@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Are you sure you want to delete your account?" xml:space="preserve">
-    <value>क्या आप वाकई अपनी खाता हटाना चाहते हैं?</value>
+    <value>क्या आप वाकई अपना खाता हटाना चाहते हैं?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>रद्द करें</value>

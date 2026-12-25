@@ -34,7 +34,7 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Λάθος Αίτημα</value>
@@ -97,7 +97,7 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Internal Server Error</value>
+    <value>Εσωτερικό Σφάλμα Διακομιστή</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Μπλοκάρισμα</value>

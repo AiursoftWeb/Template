@@ -49,7 +49,7 @@
     <value>Достигайте большего с Aiursoft Template</value>
   </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
-    <value>Встроенные конечные точки здоровья Actuator</value>
+    <value>Встроенные конечные точки проверки состояния Actuator</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>Сайт администратора включен</value>
@@ -70,13 +70,13 @@
     <value>Anduin Xue</value>
   </data>
   <data name="Artificial Intelligence Translation" xml:space="preserve">
-    <value>Искусственный интеллект — перевод</value>
+    <value>Перевод на основе искусственного интеллекта</value>
   </data>
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
   </data>
   <data name="Auto Deployment" xml:space="preserve">
-    <value>Автоматическая развертка</value>
+    <value>Автоматическое развёртывание</value>
   </data>
   <data name="Auto compression and privacy" xml:space="preserve">
     <value>Автоматическое сжатие и конфиденциальность</value>
@@ -124,7 +124,7 @@
     <value>Для начинающих</value>
   </data>
   <data name="Bilingual Tutorials" xml:space="preserve">
-    <value>Двухязычные руководства</value>
+    <value>Двуязычные руководства</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Соберите один раз, запускайте где угодно. Полностью контейнерная архитектура.</value>
@@ -133,7 +133,7 @@
     <value>Создайте свой следующий большой проект,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>Создано для инженеров, которым важны качество.</value>
+    <value>Создано для инженеров, которым важно качество.</value>
   </data>
   <data name="Built with Aiursoft Template" xml:space="preserve">
     <value>Создано с использованием шаблона Aiursoft</value>
@@ -157,7 +157,7 @@
     <value>Встроенное промежуточное ПО OpenID Connect</value>
   </data>
   <data name="Built-in Policy-based authorization" xml:space="preserve">
-    <value>Встроенная политика на основе авторизации</value>
+    <value>Встроенная авторизация на основе политик</value>
   </data>
   <data name="Built-in Roslyn Analyzers" xml:space="preserve">
     <value>Встроенные анализаторы Roslyn</value>
@@ -271,7 +271,7 @@
     <value>Подготовлено для развертывания в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Готово к простому развёртыванию в Docker</value>
   </data>
   <data name="Documentation" xml:space="preserve">
     <value>Документация</value>
@@ -334,7 +334,7 @@
     <value>Требуется настройка Flake8/Pylint</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
-    <value>Гибкая API</value>
+    <value>Гибкий API</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
     <value>Основатель и архитектор компании Aiursoft</value>
@@ -361,7 +361,7 @@
     <value>Полный RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Full Stack Open Source</value>
+    <value>Полный стек с открытым исходным кодом</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>Полный стек с открытым исходным кодом. Полностью бесплатное программное обеспечение, без платных функций. Создано исключительно на открытых стандартах.</value>
@@ -406,7 +406,7 @@
     <value>Доступен middleware для проверок состояния</value>
   </data>
   <data name="Health check package available" xml:space="preserve">
-    <value>Пакет для проверки доступности доступен</value>
+    <value>Доступен пакет проверки состояния</value>
   </data>
   <data name="Hello World!" xml:space="preserve">
     <value>Здравствуй, мир!</value>
@@ -439,7 +439,7 @@
     <value>Поддержка IDE</value>
   </data>
   <data name="In-memory DB, temp FS, and HTTP simulation" xml:space="preserve">
-    <value>In-memory DB, temp FS, and HTTP simulation</value>
+    <value>БД в памяти, временная ФС и симуляция HTTP</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>Включено</value>
@@ -481,13 +481,13 @@
     <value>Готово для K8s / Swarm</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>Проверка линт-кода</value>
+    <value>Проверка линтером</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>Лицензия MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>Лицензия MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Поддерживайте высокое качество кода</value>
@@ -559,7 +559,7 @@
     <value>Требуется ручная настройка</value>
   </data>
   <data name="Needs third-party plugins" xml:space="preserve">
-    <value>Требуется сторонние плагины</value>
+    <value>Требуются сторонние плагины</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Нет зависимости от любого поставщика облачных услуг. Запускайте где угодно, когда угодно.</value>
@@ -646,7 +646,7 @@
     <value>Беспрепятственно интегрируйтесь с любым провайдером OpenID Connect с автоматической синхронизацией ролей.</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>Смените с уверенностью</value>
+    <value>Переходите с уверенностью</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Просто и легко</value>
@@ -664,13 +664,13 @@
     <value>Умный тёмный режим, который автоматически подстраивается под системные настройки пользователя.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>Стандартный OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Стандартная реализация. Переключение поставщиков без компиляции.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Начните доставку ценности.</value>
+    <value>Начните создавать ценность.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Начать новый проект</value>
@@ -697,7 +697,7 @@
     <value>Строгие правила линтинга с 0 предупреждений в проекте по умолчанию.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>Сильно согласованный линтинг</value>
+    <value>Строгий и единообразный линтинг</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Поддерживает JetBrains Rider для простого исправления стиля кода.</value>
@@ -778,7 +778,7 @@
     <value>Что говорят наши разработчики</value>
   </data>
   <data name="Why choose Aiursoft Template?" xml:space="preserve">
-    <value>Почему выбрать Aiursoft Template?</value>
+    <value>Почему стоит выбрать Aiursoft Template?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Почему стоит использовать шаблон Aiursoft?</value>

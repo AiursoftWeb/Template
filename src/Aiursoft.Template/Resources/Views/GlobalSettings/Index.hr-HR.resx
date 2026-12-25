@@ -28,7 +28,7 @@
     <value>Konfigurirano</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>Pristupljeno - unesite novu vrijednost za zamjenu</value>
+    <value>Konfigurirano - unesite novu vrijednost za zamjenu</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Opis</value>
@@ -43,7 +43,7 @@
     <value>Unesite tajnu</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Upravljajte globalnim postavkama aplikacije. Izvori nadjačavanja konfiguracije su samo za čitanje.</value>

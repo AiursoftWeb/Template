@@ -88,13 +88,13 @@
     <value>功能</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>全球設定</value>
+    <value>全域設定</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>首頁</value>
   </data>
   <data name="Index" xml:space="preserve">
-    <value>索引</value>
+    <value>首頁</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>資訊</value>
