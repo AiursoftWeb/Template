@@ -64,7 +64,7 @@
     <value>Projenin logosu navbar ve footer&apos;da gösterilir. jpg, png, svg desteklenir.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontend'de görüntülenen proje adı.</value>
+    <value>Frontend&apos;de görüntülenen proje adı.</value>
   </data>
 
 </root>
