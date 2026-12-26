@@ -49,7 +49,7 @@
     <value>借助 Aiursoft Template 成就更多可能</value>
   </data>
   <data name="Actuator health endpoints built-in" xml:space="preserve">
-    <value>内置执行器健康端点</value>
+    <value>内置 Actuator 健康检查端点</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
     <value>包含管理站点</value>
