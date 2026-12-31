@@ -98,7 +98,7 @@ Sign in with the initial local account to explore user and role management, file
 * [Stathub](https://github.com/aiursoftweb/stathub)
 * [MarkToHtml](https://github.com/aiursoftweb/marktohtml)
 * [MusicTools](https://github.com/aiursoftweb/musictools)
-* [AnduinOS Home](https://github.com/aiursoftweb/AnduinOS-Home)
+* [AnduinOS Home](https://github.com/aiursoftweb/AnduinOSHome)
 * [Manhours](https://github.com/aiursoftweb/manhours)
 * [Tracer](https://github.com/aiursoftweb/tracer)
 * [Warp](https://github.com/aiursoftweb/warp)
@@ -127,6 +127,8 @@ Sign in with the initial local account to explore user and role management, file
 * [LicenseServer](https://github.com/aiursoftweb/licenseserver)
 * [LightHappier](https://github.com/aiursoftweb/lighthappier)
 * [ChessServer](https://github.com/aiursoftweb/chessserver)
+* [Kahla](https://github.com/aiursoftweb/kahla)
+* [FMC](https://github.com/aiursoftweb/fmc)
 
 ### README structure
 
